@@ -1,0 +1,19 @@
+/*CMD
+  command: can
+  help: 
+  need_reply: false
+  auto_retry_time: 
+  folder: 
+
+  <<ANSWER
+
+  ANSWER
+
+  <<KEYBOARD
+
+  KEYBOARD
+  aliases: 
+  group: 
+CMD*/
+
+Api.deleteMessage({ message_id: request.message_id })
